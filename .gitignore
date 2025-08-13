@@ -1,0 +1,7 @@
+/*
+!.gitignore
+!/resources
+/resources/*
+!/resources/profiles
+/resources/profiles/*
+!/resources/profiles/Creality*
