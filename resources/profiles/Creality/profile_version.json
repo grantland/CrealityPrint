@@ -1,0 +1,432 @@
+{
+    "Creality": [
+        {
+            "name": "Creality Sermoon V1 Pro",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Sermoon D3 Pro",
+            "showVersion": "V3.6.0",
+            "nozzleDiameter": [
+                "0.4",
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Sermoon D3",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K1C",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality K1C",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality K1C",
+            "showVersion": "V3.14.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K1 SE",
+            "showVersion": "V3.4.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality K1 SE",
+            "showVersion": "V3.4.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality K1 SE",
+            "showVersion": "V3.8.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality GS-02",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality GS-01",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Sonic_Ender-5 S1",
+            "showVersion": "V3.0.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Sonic_Ender-3 S1",
+            "showVersion": "V3.0.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality GS-03",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality GS-03",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality GS-03",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality GS-03",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.2"
+            ]
+        },
+        {
+            "name": "Creality K2",
+            "showVersion": "V3.1.2",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Hi",
+            "showVersion": "V3.11.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality Hi",
+            "showVersion": "V3.11.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality Hi",
+            "showVersion": "V3.15.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Hi",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.2"
+            ]
+        },
+        {
+            "name": "Creality K2 Pro",
+            "showVersion": "V3.1.1",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K2 Plus",
+            "showVersion": "V3.9.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality K2 Plus",
+            "showVersion": "V3.9.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality K2 Plus",
+            "showVersion": "V3.14.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K2 Plus",
+            "showVersion": "V3.9.1",
+            "nozzleDiameter": [
+                "0.2"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3 KE",
+            "showVersion": "V3.3.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-5 Max",
+            "showVersion": "V3.7.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-10 SE",
+            "showVersion": "V3.4.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3 Plus",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3 Plus",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3 Plus",
+            "showVersion": "V3.6.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3",
+            "showVersion": "V3.4.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3",
+            "showVersion": "V3.5.1",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-5 S1",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-5 Plus",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V3 SE",
+            "showVersion": "V3.3.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 V2",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 S1 Pro",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 S1 Plus",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 S1",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 Neo",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 Max Neo",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3 Max",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-3",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality Ender-2 Pro",
+            "showVersion": "V3.3.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-M4",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K1 Max",
+            "showVersion": "V3.6.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality K1 Max",
+            "showVersion": "V3.6.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality K1 Max",
+            "showVersion": "V3.12.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality K1",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.8"
+            ]
+        },
+        {
+            "name": "Creality K1",
+            "showVersion": "V3.5.0",
+            "nozzleDiameter": [
+                "0.6"
+            ]
+        },
+        {
+            "name": "Creality K1",
+            "showVersion": "V3.12.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-6 SE",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-20 Pro",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-10S Pro V2",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-10 Smart Pro",
+            "showVersion": "V3.3.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-10 Smart",
+            "showVersion": "V3.1.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        },
+        {
+            "name": "Creality CR-10",
+            "showVersion": "V3.2.0",
+            "nozzleDiameter": [
+                "0.4"
+            ]
+        }
+    ]
+}
